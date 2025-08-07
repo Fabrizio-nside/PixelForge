@@ -1,0 +1,310 @@
+/* ======= BLOQUES ======= */
+
+.header {
+  background-color: #1e1e2f;
+  color: white;
+  padding: 20px;
+}
+
+.main {
+  padding: 20px;
+}
+
+.footer {
+  background-color: #12121a;
+  color: #aaa;
+  text-align: center;
+  padding: 15px;
+}
+
+/* ======= ELEMENTOS ======= */
+
+.header {
+  background-color: #1e1e2f;
+  padding: 20px;
+  color: white;
+}
+
+.header__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* Para móviles */
+}
+
+.header__text {
+  flex: 1;
+}
+
+.header__title {
+  font-size: 2rem;
+  margin: 0 0 10px;
+}
+
+.header__nav-list {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.header__nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.header__logo {
+  width: 150px;
+  height: auto;
+  image-rendering: pixelated;
+}
+
+
+.about__title,
+.team__title,
+.games__title {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.about__text,
+.team__description,
+.games__description {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.team__image,
+.games__image {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  display: block;
+  margin: 10px 0;
+}
+
+.games__item {
+  margin-bottom: 20px;
+}
+
+.footer__text {
+  font-size: 0.9rem;
+}
+
+/* ===== MAIN ===== */
+.main {
+  background-color: #0d0d1a;
+  color: #e0e0ff;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+}
+
+/* ===== SECTIONS GENERALES ===== */
+section {
+  margin-bottom: 60px;
+  padding: 30px;
+  background-color: #1a1a33;
+  border: 1px solid #2a2a4d;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 150, 255, 0.2);
+}
+
+/* TITULOS DE SECCION */
+section h2 {
+  font-size: 1.8rem;
+  color: #66ccff;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #66ccff;
+  padding-bottom: 5px;
+}
+
+/* TEXTOS GENERALES */
+section p {
+  font-size: 1rem;
+  color: #ccc;
+}
+
+/* IMÁGENES DENTRO DE SECCIONES */
+section img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+  border: 2px solid #333;
+  border-radius: 6px;
+  image-rendering: pixelated;
+}
+
+.gallery {
+  margin-bottom: 60px;
+  padding: 30px;
+  background-color: #1a1a33;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 150, 255, 0.2);
+}
+
+.gallery__title {
+  color: #66ccff;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  border-bottom: 2px solid #66ccff;
+  padding-bottom: 5px;
+}
+
+.gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.gallery__image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 2px solid #333;
+  image-rendering: pixelated;
+}
+
+.blog {
+  margin-bottom: 60px;
+  padding: 30px;
+  background-color: #121228;
+  border-radius: 10px;
+}
+
+.blog__title {
+  color: #66ccff;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  border-bottom: 2px solid #66ccff;
+  padding-bottom: 5px;
+}
+
+.blog__post {
+  margin-bottom: 25px;
+  padding: 15px;
+  background-color: #1f1f3a;
+  border-left: 4px solid #66ccff;
+  border-radius: 5px;
+}
+
+.blog__post-title {
+  font-size: 1.2rem;
+  color: #aaddff;
+  margin-bottom: 5px;
+}
+
+.blog__post-text {
+  color: #ccc;
+}
+
+.contact {
+  margin-bottom: 60px;
+  padding: 30px;
+  background-color: #1a1a33;
+  border-radius: 10px;
+}
+
+.contact__title {
+  color: #66ccff;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  border-bottom: 2px solid #66ccff;
+  padding-bottom: 5px;
+}
+
+.contact__form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact__input,
+.contact__textarea {
+  padding: 10px;
+  border: 1px solid #333;
+  border-radius: 5px;
+  background-color: #0f0f1f;
+  color: white;
+  font-size: 1rem;
+}
+
+.contact__button {
+  background-color: #66ccff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.contact__button:hover {
+  background-color: #3399cc;
+}
+
+
+/* ===== FOOTER ===== */
+.footer {
+  background-color: #000015;
+  color: #888;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  border-top: 1px solid #222;
+}
+
+.footer__text {
+  margin: 0;
+}
+
+.social {
+  padding: 30px;
+  background-color: #111122;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.social__title {
+  color: #66ccff;
+  margin-bottom: 10px;
+  font-size: 1.8rem;
+}
+
+.social__text {
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.social__links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.social__link {
+  text-decoration: none;
+  background-color: #1f1f3a;
+  padding: 10px 15px;
+  color: #66ccff;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+.social__link:hover {
+  background-color: #3399cc;
+  color: white;
+}
+
+
+/* ===== OPCIONAL: EFECTO ENLACES ===== */
+a:hover {
+  color: #66ccff;
+  transition: color 0.3s ease;
+}
